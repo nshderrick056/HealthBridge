@@ -57,11 +57,10 @@ next-env.d.ts
 coverage/
 
 # Secrets: only .env.example is committed (this repo is public)
-.env
-.env.*
 !.env.example
 
 # Android signing
 *.jks
 *.keystore
 key.properties
+config.bat
