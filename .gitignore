@@ -56,11 +56,10 @@ next-env.d.ts
 coverage/
 
 # Environment configuration and secrets
-.env
-.env.*
 !.env.example
 
 # Android signing credentials
 *.jks
 *.keystore
 key.properties
+config.bat
